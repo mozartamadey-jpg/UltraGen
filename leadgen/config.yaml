@@ -1,0 +1,148 @@
+# LeadGen — конфигурация локального модульного лид-генератора (Этап 1)
+project:
+  name: leadgen
+  db_path: leadgen/leads.db
+  default_export_path: leadgen/batch_ready.json
+
+pilot:
+  city: Екатеринбург
+  niche: Кухни на заказ
+
+cities:
+  wave_1:
+    - Екатеринбург
+    - Челябинск
+    - Казань
+  wave_2:
+    - Уфа
+    - Пермь
+    - Самара
+    - Новосибирск
+  wave_3:
+    - Нижний Новгород
+    - Краснодар
+    - Ростов-на-Дону
+  wave_4:
+    - Москва
+    - Санкт-Петербург
+
+niches:
+  priority_1:
+    - Кухни на заказ
+    - Мебельные производства
+    - Шкафы-купе и гардеробные
+    - Дизайнеры интерьеров
+    - Двери и окна
+    - Плитка и сантехника
+    - Освещение
+    - Жалюзи и шторы
+    - Напольные покрытия
+    - Стройматериалы
+  priority_2:
+    - Строительные компании
+    - Ремонт квартир и домов
+    - Металлоконструкции
+    - Заборы и ворота
+    - Бани и сауны
+    - Бассейны
+    - Автозапчасти
+    - Спецтехника и оборудование
+    - Ландшафтный дизайн
+  priority_3:
+    - Стоматологии
+    - Медицинские клиники
+    - Ветеринарные центры
+    - Салоны красоты
+    - Барбершопы
+    - Фитнес-студии
+    - Кофейни и рестораны
+    - Магазины одежды
+
+thresholds:
+  min_rating: 4.2
+  min_reviews: 5
+  max_reviews: 150
+  new_business_min_reviews: 1
+  new_business_max_reviews: 15
+  new_business_first_review_max_days: 90
+  active_last_review_max_days: 60
+  max_chain_branches: 2
+  outdated_score_threshold: 5
+  cache_ttl_days: 60
+  good_site_cache_ttl_days: 90
+  httpx_concurrency: 25
+  httpx_timeout_sec: 6
+  ttfb_slow_ms: 2500
+  export_default_limit: 20
+
+limits:
+  per_city_niche_collect: 200
+  playwright_verify_top_n: 40
+  web_recheck_top_n: 40
+
+pseudo_sites:
+  social:
+    - vk.com
+    - vk.ru
+    - t.me
+    - telegram.me
+    - wa.me
+    - api.whatsapp.com
+    - instagram.com
+    - ok.ru
+    - youtube.com
+    - dzen.ru
+  link_aggregator:
+    - taplink.cc
+    - mssg.me
+    - hipolink.net
+    - hipolink.me
+    - linktr.ee
+    - meconnect.ru
+    - aqulas.ru
+  marketplace_or_booking:
+    - yclients.com
+    - dikidi.net
+    - dikidi.ru
+    - avito.ru
+    - ozon.ru
+    - wildberries.ru
+    - market.yandex.ru
+    - profi.ru
+    - uslugi.yandex.ru
+    - 2gis.ru
+    - yandex.ru/maps
+
+outdated_builders:
+  domains:
+    - ucoz.ru
+    - ucoz.net
+    - ucoz.org
+    - nethouse.ru
+    - wixsite.com
+    - tilda.ws
+    - setup.ru
+    - narod.ru
+    - blizko.ru
+    - pulscen.ru
+    - tiu.ru
+    - jimdo.com
+    - jimdofree.com
+    - fo.ru
+    - umi.ru
+    - lpmotor.ru
+    - turbo.site
+  html_signatures:
+    - ucoz
+    - nethouse
+    - wixsite
+    - tilda.ws
+    - setup.ru
+    - narod.ru
+    - blizko.ru
+    - pulscen.ru
+    - tiu.ru
+    - jimdo
+    - joomla! 1.
+    - joomla! 2.
+    - joomla! 3.

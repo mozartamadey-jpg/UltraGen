@@ -1,0 +1,6 @@
+{
+  "name": "LeadGen — Локальный лид-генератор",
+  "description": "Модульный локальный лид-генератор на Python и SQLite для поиска компаний без сайта, с устаревшим сайтом и недавно открывшихся бизнесов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

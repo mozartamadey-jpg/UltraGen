@@ -1,0 +1,307 @@
+{
+  "generated_at": "2026-12-03T13:42:12+00:00",
+  "filters": {
+    "city": "Екатеринбург",
+    "niche": "Кухни на заказ",
+    "segment": "ALL",
+    "min_score": 0,
+    "exclude_tech": false,
+    "limit": 20
+  },
+  "total_exported": 8,
+  "tier_counts": {
+    "A": 6,
+    "B": 2,
+    "C": 0
+  },
+  "items": [
+    {
+      "id": 37,
+      "score": 19,
+      "tier": "A",
+      "score_breakdown": {
+        "website_trigger": 5,
+        "direct_channel": 5,
+        "reviews_freshness": 4,
+        "niche_city_priority": 3,
+        "local_scale": 2
+      },
+      "name": "Кухни Модерн ЕКБ",
+      "city": "Екатеринбург",
+      "niche": "Кухни на заказ",
+      "segment": "NEW_BUSINESS",
+      "website_status": "SOCIAL_ONLY",
+      "recommended_channel": "telegram",
+      "outreach_hook": "Недавно открылись (6 отз., 4.9★) и пока без полноценного сайта — можно быстро забрать локальный поиск.",
+      "trigger": "Новый бизнес (6 отз., первый 44 дн. назад), сайт: SOCIAL_ONLY",
+      "website": "https://vk.com/modern_kuhni",
+      "contacts": {
+        "phone": "+79223334455",
+        "telegram": "https://t.me/modern_kuhni_ekb",
+        "whatsapp": null,
+        "vk": "https://vk.com/modern_kuhni",
+        "instagram": null
+      },
+      "metrics": {
+        "rating": 4.9,
+        "reviews": 6
+      },
+      "source": {
+        "name": "ymaps",
+        "id": "1098765"
+      }
+    },
+    {
+      "id": 1,
+      "score": 18,
+      "tier": "A",
+      "score_breakdown": {
+        "website_trigger": 4,
+        "direct_channel": 5,
+        "reviews_freshness": 4,
+        "niche_city_priority": 3,
+        "local_scale": 2
+      },
+      "name": "Студия кухонь Урал-Мастер",
+      "city": "Екатеринбург",
+      "niche": "Кухни на заказ",
+      "segment": "NO_SITE_SOCIALS",
+      "website_status": "SOCIAL_ONLY",
+      "recommended_channel": "telegram",
+      "outreach_hook": "Высокий рейтинг 4.8★ (38 отз.), но заявки идут только через соцсети/карты без собственного сайта с каталогом и расчётом.",
+      "trigger": "Без собственного сайта (SOCIAL_ONLY), активные отзывы и прямой контакт",
+      "website": "https://vk.com/ural_master_kitchens",
+      "contacts": {
+        "phone": "+73432014411",
+        "telegram": "@ural_master_ekb",
+        "whatsapp": null,
+        "vk": "https://vk.com/ural_master_kitchens",
+        "instagram": null
+      },
+      "metrics": {
+        "rating": 4.8,
+        "reviews": 38
+      },
+      "source": {
+        "name": "twogis",
+        "id": "2gis_ekb_k_001"
+      }
+    },
+    {
+      "id": 35,
+      "score": 18,
+      "tier": "A",
+      "score_breakdown": {
+        "website_trigger": 4,
+        "direct_channel": 5,
+        "reviews_freshness": 4,
+        "niche_city_priority": 3,
+        "local_scale": 2
+      },
+      "name": "Студия Кухни Урал-Лофт",
+      "city": "Екатеринбург",
+      "niche": "Кухни на заказ",
+      "segment": "NO_SITE_SOCIALS",
+      "website_status": "LINK_AGGREGATOR_ONLY",
+      "recommended_channel": "telegram",
+      "outreach_hook": "Высокий рейтинг 4.8★ (24 отз.), но заявки идут только через соцсети/карты без собственного сайта с каталогом и расчётом.",
+      "trigger": "Без собственного сайта (LINK_AGGREGATOR_ONLY), активные отзывы и прямой контакт",
+      "website": "https://taplink.cc/ural_loft",
+      "contacts": {
+        "phone": "+73432091122",
+        "telegram": "@ural_loft_ekb",
+        "whatsapp": null,
+        "vk": null,
+        "instagram": null
+      },
+      "metrics": {
+        "rating": 4.8,
+        "reviews": 24
+      },
+      "source": {
+        "name": "twogis",
+        "id": "2gis_Екатеринбург_0"
+      }
+    },
+    {
+      "id": 6,
+      "score": 18,
+      "tier": "A",
+      "score_breakdown": {
+        "website_trigger": 4,
+        "direct_channel": 5,
+        "reviews_freshness": 4,
+        "niche_city_priority": 3,
+        "local_scale": 2
+      },
+      "name": "ИП Самойлов Кухни",
+      "city": "Екатеринбург",
+      "niche": "Кухни на заказ",
+      "segment": "NO_SITE_SOCIALS",
+      "website_status": "MARKETPLACE_ONLY",
+      "recommended_channel": "telegram",
+      "outreach_hook": "Высокий рейтинг 4.7★ (19 отз.), но заявки идут только через соцсети/карты без собственного сайта с каталогом и расчётом.",
+      "trigger": "Без собственного сайта (MARKETPLACE_ONLY), активные отзывы и прямой контакт",
+      "website": "https://www.avito.ru/ekaterinburg/samoilov-kuhni",
+      "contacts": {
+        "phone": "+79122456011",
+        "telegram": "@samoilov_kitchen",
+        "whatsapp": null,
+        "vk": null,
+        "instagram": null
+      },
+      "metrics": {
+        "rating": 4.7,
+        "reviews": 19
+      },
+      "source": {
+        "name": "twogis",
+        "id": "2gis_ekb_k_006"
+      }
+    },
+    {
+      "id": 2,
+      "score": 17,
+      "tier": "A",
+      "score_breakdown": {
+        "website_trigger": 4,
+        "direct_channel": 4,
+        "reviews_freshness": 4,
+        "niche_city_priority": 3,
+        "local_scale": 2
+      },
+      "name": "Кухни с характером",
+      "city": "Екатеринбург",
+      "niche": "Кухни на заказ",
+      "segment": "NO_SITE_SOCIALS",
+      "website_status": "LINK_AGGREGATOR_ONLY",
+      "recommended_channel": "whatsapp",
+      "outreach_hook": "Высокий рейтинг 4.9★ (64 отз.), но заявки идут только через соцсети/карты без собственного сайта с каталогом и расчётом.",
+      "trigger": "Без собственного сайта (LINK_AGGREGATOR_ONLY), активные отзывы и прямой контакт",
+      "website": "https://taplink.cc/kuhni_harakter_ekb",
+      "contacts": {
+        "phone": "+79126028819",
+        "telegram": null,
+        "whatsapp": "https://wa.me/79126028819",
+        "vk": null,
+        "instagram": null
+      },
+      "metrics": {
+        "rating": 4.9,
+        "reviews": 64
+      },
+      "source": {
+        "name": "ymaps",
+        "id": "ym_ekb_k_002"
+      }
+    },
+    {
+      "id": 5,
+      "score": 17,
+      "tier": "A",
+      "score_breakdown": {
+        "website_trigger": 3,
+        "direct_channel": 5,
+        "reviews_freshness": 4,
+        "niche_city_priority": 3,
+        "local_scale": 2
+      },
+      "name": "Норд Кухни",
+      "city": "Екатеринбург",
+      "niche": "Кухни на заказ",
+      "segment": "NEW_BUSINESS",
+      "website_status": "UNKNOWN",
+      "recommended_channel": "telegram",
+      "outreach_hook": "Недавно открылись (8 отз., 5.0★) и пока без полноценного сайта — можно быстро забрать локальный поиск.",
+      "trigger": "Новый бизнес (8 отз., первый 34 дн. назад), сайт: UNKNOWN",
+      "website": null,
+      "contacts": {
+        "phone": "+79045419012",
+        "telegram": "@nord_kuhni_ekb",
+        "whatsapp": null,
+        "vk": "https://vk.com/nord_kuhni_ekb",
+        "instagram": null
+      },
+      "metrics": {
+        "rating": 5.0,
+        "reviews": 8
+      },
+      "source": {
+        "name": "ymaps",
+        "id": "ym_ekb_k_005"
+      }
+    },
+    {
+      "id": 7,
+      "score": 14,
+      "tier": "B",
+      "score_breakdown": {
+        "website_trigger": 2,
+        "direct_channel": 4,
+        "reviews_freshness": 3,
+        "niche_city_priority": 3,
+        "local_scale": 2
+      },
+      "name": "Фабрика кухонь Березка",
+      "city": "Екатеринбург",
+      "niche": "Кухни на заказ",
+      "segment": "OUTDATED_SITE",
+      "website_status": "TECH_ACCESS_ERROR",
+      "recommended_channel": "whatsapp",
+      "outreach_hook": "Сайт berezka-kuhni-ekb.ru ограничил автопроверку (TECH_ACCESS_ERROR) — проверить вручную перед отправкой.",
+      "trigger": "Техническое ограничение проверки (TECH_ACCESS_ERROR) для berezka-kuhni-ekb.ru — требуется ручная/повторная проверка",
+      "website": "https://berezka-kuhni-ekb.ru",
+      "contacts": {
+        "phone": "+73432681490",
+        "telegram": null,
+        "whatsapp": "+79122681490",
+        "vk": null,
+        "instagram": null
+      },
+      "metrics": {
+        "rating": 4.4,
+        "reviews": 52
+      },
+      "source": {
+        "name": "osm_overture",
+        "id": "osm_ekb_k_007"
+      }
+    },
+    {
+      "id": 4,
+      "score": 14,
+      "tier": "B",
+      "score_breakdown": {
+        "website_trigger": 2,
+        "direct_channel": 4,
+        "reviews_freshness": 3,
+        "niche_city_priority": 3,
+        "local_scale": 2
+      },
+      "name": "Ателье мебели Сканди-Урал",
+      "city": "Екатеринбург",
+      "niche": "Кухни на заказ",
+      "segment": "OUTDATED_SITE",
+      "website_status": "TECH_HTTP_403",
+      "recommended_channel": "whatsapp",
+      "outreach_hook": "Сайт skandi-ural.blizko.ru ограничил автопроверку (TECH_HTTP_403) — проверить вручную перед отправкой.",
+      "trigger": "Техническое ограничение проверки (TECH_HTTP_403) для skandi-ural.blizko.ru — требуется ручная/повторная проверка",
+      "website": "https://skandi-ural.blizko.ru",
+      "contacts": {
+        "phone": "+79221107730",
+        "telegram": null,
+        "whatsapp": "+79221107730",
+        "vk": "https://vk.com/skandi_ural_ekb",
+        "instagram": null
+      },
+      "metrics": {
+        "rating": 4.5,
+        "reviews": 47
+      },
+      "source": {
+        "name": "ymaps",
+        "id": "ym_ekb_k_004"
+      }
+    }
+  ]
+}
